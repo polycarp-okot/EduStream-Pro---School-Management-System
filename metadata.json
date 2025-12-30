@@ -1,0 +1,8 @@
+{
+  "name": "EduStream Pro - School Management System",
+  "description": "A comprehensive, AI-powered secondary school management system featuring student/teacher tracking, automated scheduling, performance analytics, and configurable school settings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
